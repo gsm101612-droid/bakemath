@@ -33,3 +33,10 @@ IMPORTANT NOTES
 - Search volume and ranking cannot be guaranteed by technical SEO changes alone. Google evaluates content usefulness, competition, authority, crawlability and many other signals.
 - Privacy policy text is a starter template, not legal advice. Update it if you add ads, analytics, forms, cookies, consent tools or other third-party services.
 - No visitor analytics or advertising code has been installed.
+
+SEO UPDATE (NOVEMBER 2026)
+- Reworked five priority landing pages: /cups-to-grams/, /fahrenheit-to-celsius/, /1-cup-flour-to-grams/, /1-cup-sugar-to-grams/ and /tablespoons-to-cups/.
+- Each priority page now has page-specific title, meta description, H1, explanatory sections, conversion/reference tables, relevant FAQs and FAQ structured data.
+- Added cross-links among related ingredient and measurement pages.
+- Kept the existing visual styles, URL structure, shared calculator JavaScript and Cloudflare Pages setup.
+- The uploaded source ZIP already had unique titles and H1s on the three pages previously flagged; this update improves their body content and relevance as well. If the live site still renders the homepage on those URLs, inspect Cloudflare deployment/routing and Google-selected canonical separately.
